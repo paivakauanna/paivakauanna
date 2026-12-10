@@ -1,54 +1,49 @@
-<div align="center">
-  <img src="./assets/header.svg" width="100%" alt="Kauanna Paiva — Full Stack Developer" />
-</div>
+<img src="assets/header-3d.svg" width="100%" alt="Kauanna Paiva — SRE & DevOps"/>
 
 <br/>
 
-<img src="./assets/sec-stack.svg" width="100%" alt="Stack" />
+<img src="assets/whoami.svg" width="100%" alt="whoami"/>
 
-<div align="center">
-<table>
-  <tr>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=aws" width="44" alt="AWS" /><br/><sub>AWS</sub></td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=html" width="44" alt="HTML" /><br/><sub>HTML</sub></td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=css" width="44" alt="CSS" /><br/><sub>CSS</sub></td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=js" width="44" alt="JavaScript" /><br/><sub>JavaScript</sub></td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=github" width="44" alt="GitHub" /><br/><sub>GitHub</sub></td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=vscode" width="44" alt="VS Code" /><br/><sub>VS Code</sub></td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=py" width="44" alt="Python" /><br/><sub>Python</sub></td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=docker" width="44" alt="Docker" /><br/><sub>Docker</sub></td>
-  </tr>
-</table>
-</div>
+```
+$ whoami
+> Kauanna Paiva · SRE & DevOps Engineer
+> focus        ▢  reliability · automation · observability
+> currently    ▢  keeping things up (and learning why they go down)
+> believes in  ▢  infrastructure as code · blameless postmortems · boring deploys
 
-<br/>
+$ uptime
+> curious since forever · load average: coffee, coffee, coffee
+```
 
-<a href="https://github.com/paivakauanna?tab=repositories">
-<img src="./assets/sec-projects.svg" width="100%" alt="Projects — view all" />
-</a>
+<img src="assets/div-stack.svg" width="100%" alt="stack"/>
 
-<div align="center">
-  <a href="https://github.com/paivakauanna/Projeto_Site_Facul-Cafeteria1-"><img src="https://github-readme-stats.vercel.app/api/pin/?username=paivakauanna&repo=Projeto_Site_Facul-Cafeteria1-&bg_color=0e0c15&title_color=c4b5fd&text_color=c9c2d6&icon_color=a78bfa&border_color=2b2838&border_radius=12&description_lines_count=3" width="49%" alt="Projeto_Site_Facul-Cafeteria1-" /></a>
-  <a href="https://github.com/paivakauanna/Cafeteria_Teste"><img src="https://github-readme-stats.vercel.app/api/pin/?username=paivakauanna&repo=Cafeteria_Teste&bg_color=0e0c15&title_color=c4b5fd&text_color=c9c2d6&icon_color=a78bfa&border_color=2b2838&border_radius=12&description_lines_count=3" width="49%" alt="Cafeteria_Teste" /></a>
-</div>
+```
+$ kubectl get skills --all-namespaces
 
-<br/>
+NAMESPACE       SKILLS                          STATUS
+cloud           aws                             Running
+containers      docker · kubernetes             Running
+os              linux                           Running
+vcs             git                             Running
+languages       python · java · c               Running
+frontend        angular · html · css            Running
+tooling         vscode · notion · figma         Running
+```
 
-<img src="./assets/sec-stats.svg" width="100%" alt="Stats" />
+<img src="assets/div-stats.svg" width="100%" alt="stats"/>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=paivakauanna&background=0e0c15&border=2b2838&ring=a78bfa&fire=c084fc&currStreakNum=f1edf7&sideNums=f1edf7&currStreakLabel=c4b5fd&sideLabels=c9c2d6&dates=9a93ab&stroke=2b2838&border_radius=12" width="57%" alt="GitHub streak" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=paivakauanna&layout=compact&bg_color=0e0c15&title_color=f1edf7&text_color=c9c2d6&border_color=2b2838&border_radius=12&card_width=320&custom_title=Top%20languages" width="41%" alt="Top languages" />
-</div>
+<p align="center">
+  <img width="100%" src="https://streak-stats.demolab.com?user=paivakauanna&hide_border=true&background=0a0a0a&stroke=2a2a2a&ring=5a5ad6&fire=5a5ad6&currStreakNum=e8e8e8&sideNums=e8e8e8&currStreakLabel=e8e8e8&sideLabels=8a8a8a&dates=8a8a8a" alt="Streak"/>
+</p>
 
-<br/>
+<img src="assets/div-contact.svg" width="100%" alt="contact"/>
 
-<img src="./assets/sec-activity.svg" width="100%" alt="Recent activity" />
+<p align="center">
+  <a href="https://www.linkedin.com/in/kauanna-paiva">linkedin</a> &nbsp;▢&nbsp;
+  <a href="mailto:paivakauanna@gmail.com">email</a> &nbsp;▢&nbsp;
+  <a href="https://github.com/paivakauanna">github</a>
+</p>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=paivakauanna&bg_color=0e0c15&color=c9c2d6&line=a78bfa&point=c084fc&area=true&area_color=7c3aed&title_color=f1edf7&hide_title=true&radius=12" width="100%" alt="Contribution graph" />
-</div>
+<p align="center"><sub>$ echo "thanks for stopping by — may your pods stay healthy"</sub></p>
 
-<br/>
-
-<img src="./assets/footer.svg" width="100%" alt="Always learning. Always building." />
+<img src="assets/footer.svg" width="100%" alt="footer"/>
