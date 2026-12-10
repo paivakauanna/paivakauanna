@@ -17,18 +17,11 @@ $ uptime
 
 <img src="assets/div-stack.svg" width="100%" alt="stack"/>
 
-```
-$ kubectl get skills --all-namespaces
-
-NAMESPACE       SKILLS                          STATUS
-cloud           aws                             Running
-containers      docker · kubernetes             Running
-os              linux                           Running
-vcs             git                             Running
-languages       python · java · c               Running
-frontend        angular · html · css            Running
-tooling         vscode · notion · figma         Running
-```
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,linux,git,python,java,c&theme=dark" alt="aws · docker · kubernetes · linux · git · python · java · c"/>
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=angular,html,css,vscode,notion,figma&theme=dark" alt="angular · html · css · vscode · notion · figma"/>
+</p>
 
 <img src="assets/div-stats.svg" width="100%" alt="stats"/>
 
